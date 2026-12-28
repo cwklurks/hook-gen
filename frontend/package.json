@@ -19,7 +19,7 @@
     "next": "16.0.7",
     "react": "19.2.0",
     "react-dom": "19.2.0",
-    "tailwind-merge": "^3.4.0",
+    "tailwind-merge": "^3.7.3",
     "tone": "^15.1.22",
     "wavesurfer.js": "^7.12.1"
   },
